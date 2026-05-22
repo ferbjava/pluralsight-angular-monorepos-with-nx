@@ -4,11 +4,13 @@ import { CallbackComponent } from './shell/callback/callback.component';
 export const APP_ROUTES: Routes = [
   {
     path: 'doggos',
-    loadChildren: () => import('./doggos').then((m) => m.DOGGOS_ROUTES),
+    loadChildren: () =>
+      import('@ps-doggo-rating/doggos/feature').then((m) => m.DOGGOS_ROUTES),
   },
   {
     path: 'about',
-    loadChildren: () => import('./about').then((m) => m.ABOUT_ROUTES),
+    loadChildren: () =>
+      import('@ps-doggo-rating/about/feature').then((m) => m.ABOUT_ROUTES),
   },
   {
     path: 'callback',
