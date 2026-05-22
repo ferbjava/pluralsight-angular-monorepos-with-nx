@@ -14,12 +14,13 @@ import { AppComponent } from './app/app.component';
 import { AuthEffects } from './app/auth/store/auth.effects';
 import { authReducer } from './app/auth/store/auth.reducer';
 import { environment } from './environments/environment';
+import { environment as env } from '@ps-doggo-rating/shared/util-environments';
 
 const webCallbackUrl = `${window.location.origin}/callback`;
 
 console.log('Running with endpoint', environment.server);
 
-if (environment.production) {
+if (env.production) {
   enableProdMode();
 }
 
