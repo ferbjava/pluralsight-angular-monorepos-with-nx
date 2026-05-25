@@ -15,7 +15,9 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
+      "@michal/pluralsight": ["libs/publishable-test/src/index.ts"],
       "@ps-doggo-rating/about/feature": ["libs/about/feature/src/index.ts"],
+      "@ps-doggo-rating/buildable-test": ["libs/buildable-test/src/index.ts"],
       "@ps-doggo-rating/doggos/domain": ["libs/doggos/domain/src/index.ts"],
       "@ps-doggo-rating/doggos/feature": ["libs/doggos/feature/src/index.ts"],
       "@ps-doggo-rating/doggos/ui": ["libs/doggos/ui/src/index.ts"],

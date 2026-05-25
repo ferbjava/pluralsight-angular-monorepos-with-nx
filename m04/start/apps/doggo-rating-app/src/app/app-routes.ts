@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { CallbackComponent } from './shell/callback/callback.component';
+import { BuildableTestModule } from '@ps-doggo-rating/buildable-test';
 
 export const APP_ROUTES: Routes = [
   {
