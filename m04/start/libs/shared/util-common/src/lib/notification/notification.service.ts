@@ -8,7 +8,7 @@ export class NotificationService {
     constructor(private toastService: ToastrService) {}
 
     showError(message?: string, title?: string): void {
-        message = message || 'There was an error';
+        message = message || 'There was an error2';
         title = title || 'Error';
         this.toastService.error(message, title);
     }
